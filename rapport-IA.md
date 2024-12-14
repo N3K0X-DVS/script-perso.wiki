@@ -6,6 +6,8 @@ Une autre partie ou j'ai beaucoup utilisé l'IA, est la partie sur les test unit
 *  D'identifier les cas de test pertinents : gestion des erreurs, vérification des formats, tri, etc.
 * De rédiger des tests de manière modulaire et systématique, tout en respectant les bonnes pratiques de la bibliothèque unittest.
 
+ ---
+
 ## experience avec L'IA
 
 ### Ce qui a bien fonctionné :
