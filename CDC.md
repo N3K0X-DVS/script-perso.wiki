@@ -27,3 +27,12 @@ fichier csv avec un format de 4 colonne(nom du produit(str), quantité(float), p
 
 # 8. Charte graphique / ergonomie
 Application CLI
+
+# 9. Enveloppe budgétaire
+pas de budget communiquer
+
+# 10. Planification
+Le projet sera développé directement
+
+# 11. Prototype / MVP
+Le prototype/MVP permettrait de tester les fonctionnalités principales (add, view, export, help,...),
