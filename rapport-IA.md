@@ -21,3 +21,19 @@ Une autre partie ou j'ai beaucoup utilisé l'IA, est la partie sur les test unit
 * Utiliser l'IA aurait pu générer un code trop générique ou inadapté, nécessitant un temps supplémentaire de débogage.
 
 En résumé, l'IA a été un excellent outil pour optimiser la création des tests unitaires et des parties simple du code, mais je l'ai délibérément écartée pour une bonne partie du développement du code principal afin de rester efficace et éviter les complications inutiles pour un projet de cette ampleur.
+
+---
+
+Exemple de prompt réalisé pour mon code:
+
+Écris une fonction Python nommée load_csv qui charge un fichier CSV situé dans un répertoire donné et qui renvoie un tuple contenant l'en-tête du fichier sous forme de liste et les données sous forme de liste de listes. Voici les contraintes et comportements que la fonction doit respecter :
+
+* La fonction doit accepter trois paramètres : le nom du fichier, le chemin du répertoire et un délimiteur (par défaut une virgule).
+* Elle doit vérifier si le fichier existe dans le répertoire et lever une exception FileNotFoundError s'il est introuvable.
+* Elle doit vérifier que le fichier n'est pas vide et lever une exception ValueError s'il l'est.
+* Elle doit vérifier que le fichier contient exactement 4 colonnes et au moins une ligne d'en-tête et une ligne de données, sinon lever des exceptions ValueError appropriées.
+* Lors de la lecture des lignes de données, elle doit convertir les deux premières colonnes en float. Si les types de données sont incorrects, une exception ValueError doit être levée. Si le nombre de colonnes est insuffisant dans une ligne, lever une exception IndexError.
+* Ajoute une cinquième colonne 'département', qui sera automatiquement remplie avec le nom du fichier (sans extension).
+* Retourne l'en-tête avec la colonne 'département' ajoutée, ainsi que les données formatées.
+
+>comme vous pouvez le constatez, pour obtenir un resultat satisfaisant, il faut etre assez precis et detaillez lorsque l'on effectue le prompt afin d'eviter de devoir trop repasser sur le code.
