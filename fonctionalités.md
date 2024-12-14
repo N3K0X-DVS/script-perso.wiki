@@ -2,9 +2,9 @@
 
 ### **1. Chargement et fusion de fichiers CSV**
 - **Spécifique :** Permet de charger des fichiers CSV dans le programme et de fusionner leurs contenus en une seule table.
-- **Mesurable :** Le programme vérifie que les en-têtes des fichiers sont identiques avant la fusion et rejette ceux qui ne correspondent pas.
+- **Mesurable :** Le programme vérifie que les en-têtes des fichiers sont identiques avant la fusion et les rejettent si ils ne correspondent pas.
 - **Atteignable :** La fusion est possible uniquement si les en-têtes sont strictement identiques ou compatibles.
-- **Réaliste :** Les fichiers CSV du répertoire courant sont listés, et l’utilisateur peut choisir celui à ajouter par un numéro.
+- **Réaliste :** Les fichiers CSV du répertoire courant sont listés, et l’utilisateur peut choisir celui à ajouter par un nombre.
 - **Temporellement définie :** Cette opération se fait en temps réel avec un retour immédiat.
 
 ---
