@@ -37,3 +37,7 @@ Exemple de prompt réalisé pour mon code:
 * Retourne l'en-tête avec la colonne 'département' ajoutée, ainsi que les données formatées.
 
 >comme vous pouvez le constatez, pour obtenir un resultat satisfaisant, il faut etre assez precis et detaillez lorsque l'on effectue le prompt afin d'eviter de devoir trop repasser sur le code.
+
+l'IA a fait une petite erreur que j'ai du corriger dans la creation des test unitaire. 
+
+lors du test data sort, il a mis un nombre en string.
