@@ -41,3 +41,5 @@ Exemple de prompt réalisé pour mon code:
 l'IA a fait une petite erreur que j'ai du corriger dans la creation des test unitaire. 
 
 lors du test data sort, il a mis un nombre en string.
+['Item3', '15', 'C'] au lieu de ['Item3', 15, 'C'].
+>cette erreur n'étais pas grave car rapide a corriger
